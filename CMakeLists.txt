@@ -60,3 +60,18 @@ if(MSVC)
 else()
     target_compile_options(librio PRIVATE -Wall -Wextra -Wpedantic)
 endif()
+
+install(TARGETS librio
+    RUNTIME DESTINATION "."
+)
+install(DIRECTORY assets/levels/
+    DESTINATION "assets/levels"
+)
+
+set(CPACK_GENERATOR ZIP)
+set(CPACK_PACKAGE_NAME "Librio")
+set(CPACK_PACKAGE_VERSION "${PROJECT_VERSION}")
+set(CPACK_PACKAGE_FILE_NAME
+    "Librio-${PROJECT_VERSION}-${CMAKE_SYSTEM_NAME}-${CMAKE_SYSTEM_PROCESSOR}"
+)
+include(CPack)
