@@ -1,7 +1,5 @@
 # Librio
 
-![Librio cover artwork](assets/artwork/librio-cover.svg)
-
 Librio is a 2D platformer about traversing levels, facing enemies, collecting
 coins, and reaching the flag at the end of each course.
 
